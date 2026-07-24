@@ -1,0 +1,235 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f2eb;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 60px 0;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ====================
+    TIÊU ĐỀ
+==================== */
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* ====================
+    BUTTON
+==================== */
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background-color: #8b5a2b;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #6d4320;
+}
+
+/* ====================
+    CARD
+==================== */
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ====================
+    FLEX
+==================== */
+
+.row {
+    display: flex;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.center {
+    align-items: center;
+}
+
+
+/* HEADER */
+
+.header {
+    padding: 24px 0;
+
+    position: sticky;
+
+    top: 0;
+
+    background: #FFE4c4;
+
+    z-index: 1000;
+}
+
+.header__navbar {
+
+    text-align: center;
+
+}
+
+.navbar__logo {
+
+    font-size: 36px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+}
+
+.navbar__logo a {
+    
+    text-decoration: none;
+
+    color:black;
+
+}
+
+.navbar__menu-list {
+    
+    font-size: 20px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+    
+    list-style: none;
+
+    cursor: pointer;
+
+    gap: 24px;
+
+}
+
+.navbar__menu-toggle{
+    display: none;
+
+    width: 44px;
+
+    height: 44px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #FFA500;
+
+    color: #fff;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+}
+
+
+
+/* Responsive */
+
+@media (max-width:1024px) {
+
+    /* CONTAINER */
+
+    .container{
+
+        width: auto;
+
+    
+        padding: 0 16px;
+    }
+
+    /* HEADER */
+    
+    .header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .header__navbar{
+        display: flex;
+        
+        justify-content: space-between;
+
+        align-items: center;
+    }
+
+    .navbar__menu-toggle {
+        display: block;
+    }
+
+    .navbar__menu-list {
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        
+        left: 0;
+        
+        width: 100%;
+
+        flex-direction: column;
+
+        gap: 16px;
+    }
+}
