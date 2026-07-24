@@ -14,7 +14,7 @@ body {
 }
 
 .container {
-    width: 1200px;
+    width: 1400px;
     margin: auto;
 }
 
@@ -40,9 +40,9 @@ button {
     cursor: pointer;
 }
 
-/* ====================
-    TIÊU ĐỀ
-==================== */
+
+/* TIÊU ĐỀ */
+
 
 h1 {
     font-size: 50px;
@@ -63,25 +63,23 @@ p {
     color: #666;
 }
 
-/* ====================
-    BUTTON
-==================== */
+/* BUTTON */
+
 
 .btn {
     padding: 12px 25px;
     border: none;
     border-radius: 30px;
-    background-color: #8b5a2b;
+    background-color: #bb7737;
     color: white;
 }
 
 .btn:hover {
-    background-color: #6d4320;
+    color: #333;
+    background-color: #fcfcfc;
 }
 
-/* ====================
-    CARD
-==================== */
+/* CARD */
 
 .card {
     background: white;
@@ -89,9 +87,9 @@ p {
     overflow: hidden;
 }
 
-/* ====================
-    FLEX
-==================== */
+
+/* FLEX */
+
 
 .row {
     display: flex;
@@ -105,6 +103,26 @@ p {
     align-items: center;
 }
 
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+/* GAP */
+
+.gap-24 {gap: 24px;}
+
+.gap-28 {gap: 28px;}
+
+.gap-32 {gap: 32px;}
+
+.gap-38 {gap: 38px;}
+
+.gap-48 {gap: 48px;}
+
+.gap-64 {gap: 64px;}
 
 /* HEADER */
 
@@ -137,8 +155,6 @@ p {
 }
 
 .navbar__logo a {
-    
-    text-decoration: none;
 
     color:black;
 
@@ -149,10 +165,6 @@ p {
     font-size: 20px;
 
     font-weight: 700;
-
-    text-decoration: none;
-    
-    list-style: none;
 
     cursor: pointer;
 
@@ -181,6 +193,66 @@ p {
 
 }
 
+/* HERO */
+
+.hero {
+    background: url(img/navbar/header.jpg);
+
+    background-repeat: no-repeat;
+
+    background-size: cover;
+
+    background-position: center;
+
+    height: 900px;
+
+
+}
+
+.hero__wrapper {
+    text-align: start;
+}
+
+.hero__content {
+    width: 700px;
+
+    padding: 68px 0;
+}
+
+.hero__content-title {
+
+    font-size: 68px;
+
+    color: white;
+
+    margin-top: 68px;
+
+    font-weight: 700;
+}
+
+.hero__content-desc {
+
+    width: 500px;
+
+    color: white;
+
+    
+}
+
+.hero__btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background-color: #fffdfa;
+    color: rgb(29, 26, 26);
+}
+
+.hero__btn:hover {
+    color: #fffafa;
+    background-color: #888684;
+}
+
+
 
 
 /* Responsive */
@@ -193,7 +265,6 @@ p {
 
         width: auto;
 
-    
         padding: 0 16px;
     }
 
@@ -232,4 +303,24 @@ p {
 
         gap: 16px;
     }
+
+    /* HERO */
+
+
+    .hero__wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 32px;
+    }
+
+    .hero__content {
+        width: auto;
+    }
+
+    .hero__content-title {
+        font-size: 48px;
+    }
+
+
 }
