@@ -111,6 +111,7 @@ p {
 
 
 /* GAP */
+.gap-18 {gap: 18px;}
 
 .gap-24 {gap: 24px;}
 
@@ -250,6 +251,39 @@ p {
 .hero__btn:hover {
     color: #fffafa;
     background-color: #888684;
+}
+
+/* FEATURE */
+
+.features { 
+    height: 300px;
+}
+
+.features h2 {
+    font-size: 46px;
+    text-align: center;
+}
+
+.features__list {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.features__list hr {
+    border: 1px solid #bb7737;
+}
+
+.features__card {
+
+    align-items: center;
+    text-align: center;
+    
+}
+
+.features__card img{
+    width: 100px;
+    border-radius: 100%;
 }
 
 
