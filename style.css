@@ -369,6 +369,10 @@ p {
     cursor: pointer;
 }
 
+.about__btn-offer:hover {
+    background: white;
+    color: #333;
+}
 
 
 
