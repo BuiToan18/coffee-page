@@ -287,7 +287,7 @@ p {
     border-radius: 100%;
 }
 
-/* About */
+/* ABOUT */
 
 .about {
     margin: 80px 0;
@@ -305,12 +305,12 @@ p {
     height: 420px;
 }
 
-/* Card bên trái */
+
 .about__card {
     flex: 1;
     background: #4b2d1d;
     color: #fff;
-    padding: 42px;
+    padding: 42px 42px 0 42px;
     justify-content: center;
 }
 
@@ -325,7 +325,7 @@ p {
 
 }
 
-/* Ảnh giữa */
+
 .about__img {
     flex: 1;
 }
@@ -336,7 +336,7 @@ p {
     object-fit: cover;
 }
 
-/* Khối bên phải */
+
 .about__offer {
     flex: 2;
     background: #f7e8d5;
@@ -358,7 +358,6 @@ p {
     color: #666;
 }
 
-/* Button */
 .about__btn-offer {
     width: fit-content;
     padding: 12px 30px;
@@ -374,10 +373,28 @@ p {
     color: #333;
 }
 
+/* MENU */
 
+.menu__order h2 {
+    text-align: center;
+    margin-bottom: 24px;
+}
 
+.menu__card img {
+    width: 200px;
+    border-radius: 8%;
+}
 
+.menu__card-name {
+    font-size: 28px;
+    color: #333;
+    font-weight: 700;
+}
 
+.menu__card-price {
+    font-size: large;
+    color: red;
+}
 
 /* Responsive */
 
