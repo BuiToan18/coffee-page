@@ -442,6 +442,32 @@ p {
  
 }
 
+/* STATS */
+
+.stats {
+    margin-top: 64px;
+    height: 30vh;
+}
+
+.stats__list {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.stats__list hr {
+    border: 1px solid #bb7737;
+}
+
+
+.stats__card img{
+    width: 100px;
+    border: 3px solid #bb7737;
+    border-radius: 100%;
+}
+
+
+
 /* Responsive */
 
 @media (max-width:1024px) {
