@@ -396,6 +396,52 @@ p {
     color: red;
 }
 
+
+/* HERO CHILD */
+
+.hero__child {
+    background: url(img/navbar/header__nov.jpg);
+
+    background-repeat: no-repeat;
+
+    background-size: cover;
+
+    background-position: center;
+
+    height: 400px;
+
+
+}
+
+.hero__wrapper {
+    text-align: start;
+}
+
+.hero__child-content {
+    width: 500px;
+
+    padding: 68px 0;
+}
+
+.hero__child-content--title {
+
+    font-size: 42px;
+
+    color: white;
+
+    margin-top: 24px;
+
+    font-weight: 700;
+}
+
+.hero__child-content--desc {
+
+    width: 450px;
+
+    color: rgb(255, 255, 255);
+ 
+}
+
 /* Responsive */
 
 @media (max-width:1024px) {
