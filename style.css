@@ -446,7 +446,7 @@ p {
 
 .stats {
     margin-top: 64px;
-    height: 30vh;
+    height: 15vh;
 }
 
 .stats__list {
@@ -466,7 +466,30 @@ p {
     border-radius: 100%;
 }
 
+/* FOOTER */
 
+.footer {
+    height: 15vh;
+    background: #5a321e;
+}
+
+.footer__wrapper {
+    padding-top: 32px;
+}
+.footer__content h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+
+.footer__content p {
+    color: white;
+}
+
+.footer__img img {
+    width: 50px;
+    border-radius: 100%;
+}
 
 /* Responsive */
 
